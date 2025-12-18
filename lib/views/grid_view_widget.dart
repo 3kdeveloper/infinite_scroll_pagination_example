@@ -2,7 +2,7 @@ import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
 import 'package:infinite_scroll_pagination_example/models/products_model.dart';
 import 'package:infinite_scroll_pagination_example/view_model/products_view_model.dart';
-import 'package:infinite_scroll_pagination_example/widgets/paged_widget.dart';
+import 'package:infinite_scroll_pagination_example/widgets/paged_grid_view_widget.dart';
 
 class GridViewWidget extends StatelessWidget {
   const GridViewWidget({super.key});
@@ -11,7 +11,7 @@ class GridViewWidget extends StatelessWidget {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(title: Text('Grid View')),
-      body: Paged<ProductModel>.grid(
+      body: PagedGridViewWidget<ProductModel>(
         itemBuilder: (context, item, index) => Container(
           alignment: Alignment.center,
           decoration: BoxDecoration(
